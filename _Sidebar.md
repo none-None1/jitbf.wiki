@@ -7,3 +7,4 @@
 
 ### Characteristics
 * [How does it work?](https://github.com/none-None1/jitbf/wiki/How-does-it-work%3F)
+* [How fast is it?](https://github.com/none-None1/jitbf/wiki/How-fast-is-it%3F)
