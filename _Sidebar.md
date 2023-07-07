@@ -3,3 +3,4 @@
 
 ### How to install & use?
 * [How to install?](https://github.com/none-None1/jitbf/wiki/How-to-install%3F)
+* [How to use?](https://github.com/none-None1/jitbf/wiki/How-to-use%3F)
